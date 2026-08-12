@@ -2,6 +2,24 @@
 
 이 프로젝트는 [Semantic Versioning](https://semver.org/)을 따릅니다.
 
+## [1.3.0-fork] - 2026-08-12 (youjhun fork)
+
+### Added
+- `references/execution-ledger.md` — 실행 원장 정본 스펙: `_workspace/agent-runs/YYYY-MM.jsonl` 경로·JSONL 스키마·PostToolUse 훅 레퍼런스 구현·Hunwiki 유닛별 미러 맵
+- `references/multi-repo-guide.md` — 2층 구조(함대 오케스트레이터 + 레포별 팀), 함대 레지스트리 스키마, 크로스레포 디스패치 3경로(direct/headless/work-order)
+- SKILL.md Phase 0-4 멀티레포 감사, Phase 5-0-1 원장 기재 의무, Phase 6-7 원장 검증
+- 에이전트 정의에 `## 호출 경로` 필수 섹션 (호출자 없는 에이전트 생성 금지)
+
+### Changed
+- **기본 실행 모드가 에이전트 팀 → 하이브리드-GA로 변경** — GA `Agent` 도구 오케스트레이션이 몸통, 팀 모드는 플래그 감지 시 옵트인 레이어 (플래그 없는 환경의 침묵 폴백을 명시된 기본 경로로 전환)
+- `references/orchestrator-template.md` 재구성: 템플릿 A=GA 서브 에이전트(기본), B=에이전트 팀(옵트인, Phase 0.5 모드 감지 블록 필수), C=A 몸통+B 레이어
+
+### Fixed
+- `docs/quickstart.md` 설치 명령 `harness@harness` → `harness@harness-marketplace` (marketplace.json과 일치)
+- `docs/experimental-dependency.md` dead link 정리 (P-13 앵커, show-hn-launch-kit)
+
+---
+
 ## [Unreleased]
 
 ### Added

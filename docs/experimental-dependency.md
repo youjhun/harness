@@ -62,7 +62,7 @@ Each scenario lists the **detection trigger** (how we will know it happened), th
 
 ### Scenario A — Flag removed (Agent Teams promoted to GA)
 
-**Trigger detection:** Anthropic Claude Code Changelog publishes "Agent Teams is now GA" **or** `claude-code` binary no longer requires `CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1` (detected by nightly CI in [P-13](#).
+**Trigger detection:** Anthropic Claude Code Changelog publishes "Agent Teams is now GA" **or** `claude-code` binary no longer requires `CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1` (detected by nightly CI, roadmap P-13 — 미구축).
 
 **Probability (subjective):** High — this is the path the three blog posts above telegraph.
 
@@ -149,5 +149,5 @@ We commit to the following **observable SLA**. Missing it is grounds for filing 
 
 **Related documents:**
 - [`docs/quickstart.md`](./quickstart.md) — 5-minute install walkthrough
-- [`docs/show-hn-launch-kit.md`](./show-hn-launch-kit.md) — Public launch package
+- `docs/show-hn-launch-kit.md` *(미작성)* — Public launch package
 - `docs/compatibility-matrix.md` *(pending P-13)* — Claude Code × harness version table
